@@ -11,7 +11,7 @@ The jets are for show only: they make no thrust. Your hand does the lifting.
 | Folder | What's inside |
 |---|---|
 | `plates/` | Four ready-arranged print plates (3MF) for a 180 × 180 mm bed |
-| `stl/` | Each part on its own, already turned the right way up. `x4` in a name means print four |
+| `stlfiles/` | Each part on its own, already turned the right way up. `x4` in a name means print four |
 | `PRINT-CHECK.md` | Printability check: wall thickness, supports, clearances, and what is still untested |
 
 ## Print settings
